@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:notes_app/widgets/note_options_menu.dart';
-import '../models/note_model.dart';
+import 'package:notes_app/models/note_model.dart';
 
 class NoteViewScreen extends StatelessWidget {
   final NoteModel note;

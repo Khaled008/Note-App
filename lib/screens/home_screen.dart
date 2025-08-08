@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import 'package:notes_app/theme_provider.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:notes_app/models/note_model.dart';
 import 'package:notes_app/widgets/note_card.dart';
@@ -100,6 +102,18 @@ class _HomeScreenState extends State<HomeScreen> {
         backgroundColor: Colors.white,
         foregroundColor: Colors.black,
         actions: [
+          Row(
+            children: [
+              Consumer<ThemeProvider>(
+                builder: (context, themeProvider, _) {
+                  return Switch(
+                    value: themeProvider.themeMode == ThemeMode.dark,
+                    onChanged: (value) => themeProvider.toggleTheme(value),
+                  );
+                },
+              ),
+            ],
+          ),
           Container(
             margin: const EdgeInsets.only(right: 12.0, top: 8.0),
             width: 30,

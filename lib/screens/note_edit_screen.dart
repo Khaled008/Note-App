@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:uuid/uuid.dart';
-import '../models/note_model.dart';
+import 'package:notes_app/models/note_model.dart';
 
 class NoteEditScreen extends StatefulWidget {
   final Function(NoteModel note) onSave;
